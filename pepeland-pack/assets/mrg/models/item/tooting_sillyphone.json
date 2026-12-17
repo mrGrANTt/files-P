@@ -1,0 +1,33 @@
+{
+	"parent": "mrg:item/sillyphone",
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [-44.01, 41.26, 106.34],
+			"translation": [-3.5, 2.75, 12.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [-42.29, 46.57, 114.85],
+			"translation": [-3.75, 2.75, 12]
+		},
+		"firstperson_righthand": {
+			"rotation": [-70.95, 60.75, 129.01],
+			"translation": [6, -2.25, -3.75]
+		},
+		"firstperson_lefthand": {
+			"rotation": [-50.08, 75.61, 100.49],
+			"translation": [5, 0.25, -3.5]
+		},
+		"ground": {
+			"translation": [0, 5.25, 0]
+		},
+		"gui": {
+			"rotation": [-147, 42.75, -180],
+			"translation": [0, 4.75, 0],
+			"scale": [1.33203, 1.25, 1]
+		},
+		"fixed": {
+			"rotation": [-90, 0, 0],
+			"translation": [-0.25, 0.5, -7]
+		}
+	}
+}

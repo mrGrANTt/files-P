@@ -1,0 +1,552 @@
+{
+	"model": {
+		"type": "condition",
+		"on_false": {
+			"type": "select",
+			"fallback": {
+				"type": "select",
+				"property": "custom_model_data",
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "item/crossbow"
+				},
+				"cases": [
+					{
+						"when": "gray_gun",
+						"model": {
+							"type": "minecraft:model",
+							"model": "minecraft:item/pepeland/crossbow/gray_gun/gray_gun"
+						}
+					},
+					{
+						"when": "gun",
+						"model": {
+							"type": "minecraft:model",
+							"model": "minecraft:item/pepeland/crossbow/gun/gun"
+						}
+					},
+					{
+						"when": "pooshka",
+						"model": {
+							"type": "minecraft:model",
+							"model": "minecraft:item/pepeland/crossbow/pooshka/pooshka"
+						}
+					},
+					{
+						"when": "mr_grantt",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/mr_grantt"
+						}
+					},
+					{
+						"when": "tnt_piggy",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/tnt_piggy"
+						}         
+					},
+					{
+						"when": "bombo4ka",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/bombo4ka"
+						}         
+					},
+					{
+					"when": "blincek_",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/blincek_"
+						}         
+					},
+					{
+						"when": "veroy",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/veroy"
+						}         
+					},
+					{
+						"when": "rivia298",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/rivia298"
+						}         
+					},
+					{
+						"when": "kovrik",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/kovrik"
+						}         
+					},
+					{
+						"when": "zetrixorus",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/zetrixorus"
+						}         
+					}
+				]
+			},
+			"cases": [
+				{
+					"model": {
+						"type": "select",
+						"property": "custom_model_data",
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "item/crossbow_arrow"
+						},
+						"cases": [
+							{
+								"when": "gray_gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gray_gun/gray_gun_pulling_2"
+								}
+							},
+							{
+								"when": "gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gun/gun_pulling_2"
+								}
+							},
+							{
+								"when": "pooshka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/pooshka/pooshka_pulling_2"
+								}
+							},
+							{
+								"when": "mr_grantt",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/mr_grantt"
+								}
+							},
+							{
+								"when": "tnt_piggy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/tnt_piggy"
+								}         
+							},
+							{
+								"when": "bombo4ka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/bombo4ka"
+								}         
+							},
+							{
+							"when": "blincek_",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/blincek_"
+								}         
+							},
+							{
+								"when": "veroy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/veroy"
+								}         
+							},
+							{
+								"when": "rivia298",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/rivia298"
+								}         
+							},
+							{
+								"when": "kovrik",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/kovrik"
+								}         
+							},
+							{
+								"when": "zetrixorus",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/zetrixorus"
+								}         
+							}
+						]
+					},
+					"when": "arrow"
+				},
+				{
+					"model": {
+						"type": "select",
+						"property": "custom_model_data",
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "item/crossbow_firework"
+						},
+						"cases": [
+							{
+								"when": "gray_gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gray_gun/gray_gun_pulling_2"
+								}
+							},
+							{
+								"when": "gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gun/gun_pulling_2"
+								}
+							},
+							{
+								"when": "pooshka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/pooshka/pooshka_pulling_2"
+								}
+							},
+							{
+								"when": "mr_grantt",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/mr_grantt"
+								}
+							},
+							{
+								"when": "tnt_piggy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/tnt_piggy"
+								}         
+							},
+							{
+								"when": "bombo4ka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/bombo4ka"
+								}         
+							},
+							{
+							"when": "blincek_",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/blincek_"
+								}         
+							},
+							{
+								"when": "veroy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/veroy"
+								}         
+							},
+							{
+								"when": "rivia298",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/rivia298"
+								}         
+							},
+							{
+								"when": "kovrik",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/kovrik"
+								}         
+							},
+							{
+								"when": "zetrixorus",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/zetrixorus"
+								}         
+							}
+						]
+					},
+					"when": "rocket"
+				}
+			],
+			"property": "charge_type"
+		},
+		"on_true": {
+			"type": "range_dispatch",
+			"entries": [
+				{
+					"model": {
+						"type": "select",
+						"property": "custom_model_data",
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "item/crossbow_pulling_1"
+						},
+						"cases": [
+							{
+								"when": "gray_gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gray_gun/gray_gun_pulling_1"
+								}
+							},
+							{
+								"when": "gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gun/gun_pulling_1"
+								}
+							},
+							{
+								"when": "pooshka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/pooshka/pooshka_pulling_1"
+								}
+							},
+							{
+								"when": "mr_grantt",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/mr_grantt"
+								}
+							},
+							{
+								"when": "tnt_piggy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/tnt_piggy"
+								}         
+							},
+							{
+								"when": "bombo4ka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/bombo4ka"
+								}         
+							},
+							{
+							"when": "blincek_",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/blincek_"
+								}         
+							},
+							{
+								"when": "veroy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/veroy"
+								}         
+							},
+							{
+								"when": "rivia298",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/rivia298"
+								}         
+							},
+							{
+								"when": "kovrik",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/kovrik"
+								}         
+							},
+							{
+								"when": "zetrixorus",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/zetrixorus"
+								}         
+							}
+						]
+					},
+					"threshold": 0.58
+				},
+				{
+					"model": {
+						"type": "select",
+						"property": "custom_model_data",
+						"fallback": {
+							"type": "minecraft:model",
+							"model": "item/crossbow_pulling_2"
+						},
+						"cases": [
+							{
+								"when": "gray_gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gray_gun/gray_gun_pulling_2"
+								}
+							},
+							{
+								"when": "gun",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/gun/gun_pulling_2"
+								}
+							},
+							{
+								"when": "pooshka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "minecraft:item/pepeland/crossbow/pooshka/pooshka_pulling_2"
+								}
+							},
+							{
+								"when": "mr_grantt",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/mr_grantt"
+								}
+							},
+							{
+								"when": "tnt_piggy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/tnt_piggy"
+								}         
+							},
+							{
+								"when": "bombo4ka",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/bombo4ka"
+								}         
+							},
+							{
+							"when": "blincek_",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/blincek_"
+								}         
+							},
+							{
+								"when": "veroy",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/veroy"
+								}         
+							},
+							{
+								"when": "rivia298",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/rivia298"
+								}         
+							},
+							{
+								"when": "kovrik",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/kovrik"
+								}         
+							},
+							{
+								"when": "zetrixorus",
+								"model": {
+									"type": "minecraft:model",
+									"model": "blincek:item/zetrixorus"
+								}         
+							}
+						]
+					},
+					"threshold": 1
+				}
+			],
+			"fallback": {
+				"type": "select",
+				"property": "custom_model_data",
+				"fallback": {
+					"type": "minecraft:model",
+					"model": "item/crossbow_pulling_0"
+				},
+				"cases": [
+					{
+						"when": "gray_gun",
+						"model": {
+							"type": "minecraft:model",
+							"model": "minecraft:item/pepeland/crossbow/gray_gun/gray_gun"
+						}
+					},
+					{
+						"when": "gun",
+						"model": {
+							"type": "minecraft:model",
+							"model": "minecraft:item/pepeland/crossbow/gun/gun"
+						}
+					},
+					{
+						"when": "pooshka",
+						"model": {
+							"type": "minecraft:model",
+							"model": "minecraft:item/pepeland/crossbow/pooshka/pooshka"
+						}
+					},
+					{
+						"when": "mr_grantt",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/mr_grantt"
+						}
+					},
+					{
+						"when": "tnt_piggy",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/tnt_piggy"
+						}         
+					},
+					{
+						"when": "bombo4ka",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/bombo4ka"
+						}         
+					},
+					{
+					"when": "blincek_",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/blincek_"
+						}         
+					},
+					{
+						"when": "veroy",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/veroy"
+						}         
+					},
+					{
+						"when": "rivia298",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/rivia298"
+						}         
+					},
+					{
+						"when": "kovrik",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/kovrik"
+						}         
+					},
+					{
+						"when": "zetrixorus",
+						"model": {
+							"type": "minecraft:model",
+							"model": "blincek:item/zetrixorus"
+						}         
+					}
+				]
+			},
+			"property": "crossbow/pull"
+		},
+		"property": "using_item"
+	}
+}
